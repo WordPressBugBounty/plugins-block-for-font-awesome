@@ -3,9 +3,9 @@ Contributors: butterflymedia
 Donate link: https://buymeacoffee.com/wolffe
 Tags: font awesome, icon, svg, icon block, fontawesome
 Requires at least: 7.1
-Tested up to: 7.1.3
+Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.8.0
+Stable tag: 1.8.1
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -34,10 +34,7 @@ Font Awesome Free icons by [Fonticons, Inc.](https://fontawesome.com/), licensed
 
 ### From the same author
 
-* [Active Contacts - WordPress CRM & Follow-up Plugin](https://getbutterfly.com/wordpress-plugins/active-contacts/)
-* [LazyClone - Copy a WordPress Site Without FTP](https://getbutterfly.com/wordpress-plugins/lazyclone/)
 * [Lighthouse - WordPress Performance & Speed Optimization Plugin](https://getbutterfly.com/wordpress-plugins/lighthouse/)
-* [Active Analytics - Privacy-Friendly WordPress Analytics Plugin](https://getbutterfly.com/wordpress-plugins/active-analytics/)
 * [ImagePress - WordPress Image Gallery & Community Photo Plugin](https://getbutterfly.com/wordpress-plugins/imagepress/)
 * [eCards - WordPress eCard Plugin with Email Designer](https://getbutterfly.com/wordpress-plugins/wordpress-ecards-plugin/)
 * [Repeater for Gravity Forms - Repeater Field Add-on](https://getbutterfly.com/wordpress-plugins/gravity-forms-repeater-plugin/)
@@ -76,6 +73,9 @@ Yes. On WordPress 7.1+ the core Icon block shows a "Font Awesome Free" tab. You 
 4. Plugin settings
 
 == Changelog ==
+
+= 1.8.1 =
+* UPDATE: Tested up to WordPress 7.2
 
 = 1.8.0 =
 * FEATURE: Visual, searchable icon picker (2,000+ Font Awesome Free 7.3.1 icons) with style filter and keyboard navigation
