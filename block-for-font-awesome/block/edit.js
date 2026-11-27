@@ -110,10 +110,8 @@ const IconPicker = ({ onSelect, onClose }) => {
         el(
             'div',
             { style: { display: 'flex', gap: 16, alignItems: 'end', marginBlockEnd: 16 } },
-            el('div', { style: { flex: 1 } }, el(SearchControl, { __nextHasNoMarginBottom: true, value: search, onChange: setSearch, label: __('Search icons', 'block-for-font-awesome'), placeholder: __('Search, e.g. phone, house, arrow', 'block-for-font-awesome') })),
+            el('div', { style: { flex: 1 } }, el(SearchControl, { value: search, onChange: setSearch, label: __('Search icons', 'block-for-font-awesome'), placeholder: __('Search, e.g. phone, house, arrow', 'block-for-font-awesome') })),
             el(SelectControl, {
-                __nextHasNoMarginBottom: true,
-                __next40pxDefaultSize: true,
                 label: __('Style', 'block-for-font-awesome'),
                 value: style,
                 onChange: setStyle,
@@ -202,16 +200,12 @@ registerBlockType('getbutterfly/font-awesome', {
                     el('p', null, attributes.icon || __('No icon selected.', 'block-for-font-awesome')),
                     el(Button, { variant: 'secondary', onClick: () => setPicking(true), style: { marginBlockEnd: 16 } }, attributes.icon ? __('Replace icon', 'block-for-font-awesome') : __('Choose icon', 'block-for-font-awesome')),
                     el(TextControl, {
-                        __nextHasNoMarginBottom: true,
-                        __next40pxDefaultSize: true,
                         label: __('Accessible label', 'block-for-font-awesome'),
                         help: __('Describe what the icon means, e.g. "Call us". Leave empty if the icon is decorative.', 'block-for-font-awesome'),
                         value: attributes.label,
                         onChange: (label) => setAttributes({ label }),
                     }),
                     el(TextControl, {
-                        __nextHasNoMarginBottom: true,
-                        __next40pxDefaultSize: true,
                         type: 'url',
                         label: __('Link', 'block-for-font-awesome'),
                         placeholder: 'https://',
@@ -219,20 +213,16 @@ registerBlockType('getbutterfly/font-awesome', {
                         onChange: (faLink) => setAttributes({ faLink }),
                     }),
                     el(ToggleControl, {
-                        __nextHasNoMarginBottom: true,
                         label: __('Open link in new tab', 'block-for-font-awesome'),
                         checked: attributes.newTab,
                         onChange: (newTab) => setAttributes({ newTab }),
                     }),
                     el(ToggleControl, {
-                        __nextHasNoMarginBottom: true,
                         label: __('Fixed width', 'block-for-font-awesome'),
                         checked: attributes.fixedWidth,
                         onChange: (fixedWidth) => setAttributes({ fixedWidth }),
                     }),
                     el(SelectControl, {
-                        __nextHasNoMarginBottom: true,
-                        __next40pxDefaultSize: true,
                         label: __('Alignment', 'block-for-font-awesome'),
                         value: attributes.faAlign,
                         options: [
@@ -243,8 +233,6 @@ registerBlockType('getbutterfly/font-awesome', {
                         onChange: (faAlign) => setAttributes({ faAlign }),
                     }),
                     el(SelectControl, {
-                        __nextHasNoMarginBottom: true,
-                        __next40pxDefaultSize: true,
                         label: __('Size', 'block-for-font-awesome'),
                         value: attributes.faSize,
                         options: [{ label: __('Default', 'block-for-font-awesome'), value: '' }, ...Array.from({ length: 10 }, (_, i) => ({ label: `${i + 1}x`, value: `fa-${i + 1}x` }))],
@@ -256,8 +244,6 @@ registerBlockType('getbutterfly/font-awesome', {
                     PanelBody,
                     { title: __('Pro icons and kits', 'block-for-font-awesome'), initialOpen: !attributes.icon && !!attributes.faClass },
                     el(TextControl, {
-                        __nextHasNoMarginBottom: true,
-                        __next40pxDefaultSize: true,
                         label: __('Icon class', 'block-for-font-awesome'),
                         placeholder: 'fa-duotone fa-solid fa-house',
                         help: __('For Font Awesome Pro or kit icons, which need the Font Awesome script from the plugin settings. Free icons are output as SVG automatically.', 'block-for-font-awesome'),

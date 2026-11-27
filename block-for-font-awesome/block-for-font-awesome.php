@@ -3,7 +3,7 @@
  * Plugin Name: Block for Font Awesome Icons – Searchable Icon Picker, SVG, FA 7
  * Plugin URI: https://getbutterfly.com/wordpress-plugins/block-for-font-awesome/
  * Description: Pick Font Awesome icons from a searchable list and output them as lightweight inline SVG. Also adds Font Awesome Free to the core Icon block.
- * Version: 1.8.1
+ * Version: 1.8.2
  * Requires at least: 7.1
  * Requires PHP: 8.0
  * Author: Ciprian Popescu
@@ -69,7 +69,7 @@ if ( ! function_exists( 'add_filter' ) ) {
     exit();
 }
 
-define( 'GBFA_PLUGIN_VERSION', '1.8.1' );
+define( 'GBFA_PLUGIN_VERSION', '1.8.2' );
 define( 'GBFA5_VERSION', '5.15.4' );
 define( 'GBFA6_VERSION', '6.7.2' );
 define( 'GBFA7_VERSION', '7.3.1' );

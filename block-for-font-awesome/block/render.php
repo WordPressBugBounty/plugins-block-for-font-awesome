@@ -34,7 +34,7 @@ if ( $attributes['faColor'] !== '' && empty( $attributes['textColor'] ) && empty
 $gbfa_link = esc_url( $attributes['faLink'] );
 
 if ( $gbfa_link !== '' ) {
-    $gbfa_icon = '<a href="' . $gbfa_link . '"' . ( $attributes['newTab'] ? ' target="_blank" rel="noopener"' : '' ) . '>' . $gbfa_icon . '</a>';
+    $gbfa_icon = '<a href="' . $gbfa_link . '"' . ( $attributes['newTab'] ? ' target="_blank"' : '' ) . '>' . $gbfa_icon . '</a>';
 }
 
 printf(
@@ -45,5 +45,5 @@ printf(
             'style' => $gbfa_style,
         ]
     ),
-    $gbfa_icon // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- SVG from bundled files, attributes set via WP_HTML_Tag_Processor.
+    $gbfa_icon // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- SVG built by getbutterfly_fa_svg() from the bundled sprites with escaped attributes, or an <i> element with an escaped class.
 );

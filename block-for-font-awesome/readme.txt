@@ -5,7 +5,7 @@ Tags: font awesome, icon, svg, icon block, fontawesome
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.8.1
+Stable tag: 1.8.2
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -73,6 +73,12 @@ Yes. On WordPress 7.1+ the core Icon block shows a "Font Awesome Free" tab. You 
 4. Plugin settings
 
 == Changelog ==
+
+= 1.8.2 =
+* UPDATE: Remove the `__nextHasNoMarginBottom` and `__next40pxDefaultSize` props from the editor controls, as their behaviour is now the WordPress default
+* UPDATE: Links opening in a new tab no longer add the redundant `rel="noopener"`, matching the core blocks
+* UPDATE: Remove the unused pre-1.8 block script (`block/font-awesome-block.js`)
+* DOCS: Correct a code comment in the block render file
 
 = 1.8.1 =
 * UPDATE: Tested up to WordPress 7.2
